@@ -17,7 +17,8 @@
     "type-check": "vue-tsc --build",
     "lint": "eslint . --fix --cache",
     "format": "prettier --write src/",
-    "submodule:update": "git submodule update --remote --recursive"
+    "submodule:update": "git submodule update --remote --recursive",
+    "install:skills": "npx skills install"
   },
   "dependencies": {
     "@sindresorhus/is": "^8.1.0",
